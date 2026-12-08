@@ -30,7 +30,7 @@ div#demo-title {
 }
 
 div#demo-controls {
-  height: 160px;
+  height: 240px;
   margin: 20px;
   margin-bottom: 0;
   text-align: right;
@@ -49,7 +49,7 @@ div.para-line {
   margin-bottom: 10px;
 }
 
-select#soflow-t, #soflow-i, #soflow-u {
+select#soflow-t, select#soflow-i, select#soflow-u, select#topic, select#topic-count {
   background-position: 97% center;
   background-repeat: no-repeat;
   border: 1px solid #AAA;
@@ -60,6 +60,14 @@ select#soflow-t, #soflow-i, #soflow-u {
   white-space: nowrap;
   width: 70px;
   font-size: 10px;
+}
+
+select#topic {
+  width: 100px;
+}
+
+select#topic-count {
+  width: 55px;
 }
 
 select#soflow-l {
@@ -80,13 +88,17 @@ select#soflow-l {
 }
 
 div#demo-legend {
-  height: 160px;
+  height: 190px;
   margin: 20px;
   margin-bottom: 0;
   padding: 20px;
   border: 1px solid #ccc;
   background: #fafafa;
   text-align: left;
+}
+
+#cross-opinion-metric {
+  margin-top: 12px;
 }
 
 .symbol {

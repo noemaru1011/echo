@@ -55,7 +55,15 @@ var textSet = {
         "InfoHowQ": "How does it work?",
         "InfoHowA": "Users do four things: (1) they read messages posted/re-posted by their\nfriends; (2) they change their opinion a bit (based on the influence\nparameter) according to concordant messages (based on the tolerance\nparameter); (3) once in a while (based on the unfriending parameter)\nthey replace a friend who posts messages sufficiently different from\ntheir own opinion (based on the tolerance parameter) with a random\nfriend; and (4) they either post a new message reflecting their\nopinion, or re-post a concordant message (based on the tolerance\nparameter) from a random friend.",
         "InfoInstructionsQ": "What do I do?",
-        "InfoInstructionsA": "Initially, users have diverse random opinions and are connected in a random network. Try different values of the parameters (or pick one of the scenarios), start the simulation, and observe what happens. How do user opinions and the network structure change?"
+        "InfoInstructionsA": "Initially, users have diverse random opinions and are connected in a random network. Try different values of the parameters (or pick one of the scenarios), start the simulation, and observe what happens. How do user opinions and the network structure change?",
+        "TopicCount": "Number of topics",
+        "Topic": "Topic",
+        "TopicEconomy": "Economy",
+        "TopicEnvironment": "Environment",
+        "TopicForeign": "Foreign policy",
+        "TopicEducation": "Education",
+        "TopicHealth": "Health",
+        "CrossOpinionLinks": "Links between differing opinions",
     },
     "italiano": {
         "Language": "Italiano",
@@ -113,7 +121,15 @@ var textSet = {
         "InfoHowQ": "Come funziona?",
         "InfoHowA": "Gli utenti fanno quattro cose: (1) leggono i message postati/ri-postati dai loro amici; (2) cambiano le proprie opinioni un po' (in base al parametro di influenza) in seguito alla lettura dei messaggi concordanti (in base al parametro della tolleranza); (3) ogni tanto (in base al parametro di unfriending) sostituiscono un amico che posta messaggi sufficientemente differenti dalla loro opinione (in base al parametro della tolleranza) con un amico scelto a caso; e (4) postano un nuovo messaggio che riflette la loro opinione, o ripostano un messaggio concordante (in base al parametro della tolleranza) da un amico scelto a caso.",
         "InfoInstructionsQ": "Che cosa posso fare?",
-        "InfoInstructionsA": "Inizialmente, gli utenti hanno delle opinioni variegate e sono collegati in modo casuale. Prova differenti valori dei parametri (o scegli uno degli scenari), lancia la simulazione, e osserva cosa succede. Come cambiano le opinioni degli utenti e come cambia la struttura della rete?"
+        "InfoInstructionsA": "Inizialmente, gli utenti hanno delle opinioni variegate e sono collegati in modo casuale. Prova differenti valori dei parametri (o scegli uno degli scenari), lancia la simulazione, e osserva cosa succede. Come cambiano le opinioni degli utenti e come cambia la struttura della rete?",
+        "TopicCount": "Numero di argomenti",
+        "Topic": "Argomento",
+        "TopicEconomy": "Economia",
+        "TopicEnvironment": "Ambiente",
+        "TopicForeign": "Politica estera",
+        "TopicEducation": "Istruzione",
+        "TopicHealth": "Salute",
+        "CrossOpinionLinks": "Collegamenti tra opinioni diverse",
     },
     "japanese": {
         "Language": "日本語",
@@ -171,7 +187,15 @@ var textSet = {
         "InfoHowQ": "どのように動作するのか？",
         "InfoHowA": "ユーザは次の4つのことをします。(1)ユーザは友人が投稿・再投稿したメッセージ読みます。(2)ユーザはこれらのメッセージから影響を受けて、自分の意見を(社会的影響パラメータに基づいて)少しだけ変えます。(3)(アンフォローの頻度のパラメータに基づいて)時々、ユーザは自分の意見とは(許容範囲基づいて)十分に異なる意見のメッセージを投稿した友人1名をランダムにアンフォローし、別の友人1名をランダムに選んでフォローします。(4)ユーザは自分の意見を反映した新しいメッセージを投稿するか、ランダムに選んだ友人のメッセージを再投稿します。",
         "InfoInstructionsQ": "どうする？",
-        "InfoInstructionsA": "初期状態では、ユーザたちは多様でランダムな意見をもち、友人関係のネットワークでは互いにランダムにつながっています。異なるパラメータを選んで（あるいは、シナリオを1つ選んで）、シミュレーションを開始し、何が起こるのかを観察しましょう。どのようにユーザの意見や社会的ネットワークの構造が変化するでしょうか？"
+        "InfoInstructionsA": "初期状態では、ユーザたちは多様でランダムな意見をもち、友人関係のネットワークでは互いにランダムにつながっています。異なるパラメータを選んで（あるいは、シナリオを1つ選んで）、シミュレーションを開始し、何が起こるのかを観察しましょう。どのようにユーザの意見や社会的ネットワークの構造が変化するでしょうか？",
+        "TopicCount": "トピック数",
+        "Topic": "トピック",
+        "TopicEconomy": "経済",
+        "TopicEnvironment": "環境",
+        "TopicForeign": "外交",
+        "TopicEducation": "教育",
+        "TopicHealth": "健康",
+        "CrossOpinionLinks": "異なる意見間のリンク率",
     },
     "chinese": {
         "Language": "中文",
@@ -229,7 +253,15 @@ var textSet = {
         "InfoHowQ": "该演示的内在是如何工作的？",
         "InfoHowA": "网络中的用户做四件事情：（1）他们阅读朋友发送/转发的消息；（2）他们会根据那些来自朋友的，并且与自己观点一致的消息（根据容忍度参数）来略微地改变自己的观点（根据受影响度参数）；（3）时不时地（根据取消关注参数），他们把一个发送与自己观点不一致的消息的朋友（根据容忍度参数）替换成一个随机选取的用户；（4）他们要么发送一条新消息显示自己的观点，要么随机转发一条朋友发送的一致消息（根据容忍度参数）。",
         "InfoInstructionsQ": "我需要做什么？",
-        "InfoInstructionsA": "在演示的最开始，用户持有各种不同的观点，并形成一个随机网络。你可以设定不同的参数值，开始这个演示模型（或者选取我们提供的场景），观察即将发生的一切。比如：用户的观点和网络结构是如何改变的？"
+        "InfoInstructionsA": "在演示的最开始，用户持有各种不同的观点，并形成一个随机网络。你可以设定不同的参数值，开始这个演示模型（或者选取我们提供的场景），观察即将发生的一切。比如：用户的观点和网络结构是如何改变的？",
+        "TopicCount": "话题数量",
+        "Topic": "话题",
+        "TopicEconomy": "经济",
+        "TopicEnvironment": "环境",
+        "TopicForeign": "外交",
+        "TopicEducation": "教育",
+        "TopicHealth": "健康",
+        "CrossOpinionLinks": "不同观点之间的连接比例",
     },
     "bulgarian": {
         "Language": "Български",
@@ -287,6 +319,14 @@ var textSet = {
         "InfoHowQ": "Как работи?",
         "InfoHowA": "Потребителите правят четири неща: (1) четат съобщения, публикувани или споделени от тяхните приятели; (2) променят малко мнението си (в зависимост от параметъра \"влияние\") според съгласуващите съобщения (въз основа на параметъра \"толерантност\"); (3) от време на време (въз основа на параметъра \"разприятеляване\")\nте заместват приятел, който публикува съобщения, достатъчно различни от\nсобственото им мнение (въз основа на параметъра \"толерантност\") със случаен\nприятел; и (4) те или публикуват ново съобщение, отразяващо тяхното\nмнение или споделят някое съгласуващо съобщение (въз основа на параметъра \"толерантност\"\n) от случаен приятел.",
         "InfoInstructionsQ": "Какво мога да правя?",
-        "InfoInstructionsA": "Първоначално потребителите имат различни произволни мнения и са свързани в произволна мрежа. Опитайте различни стойности на параметрите (или изберете един от сценариите), стартирайте симулацията и наблюдавайте какво се случва. Как се променят мненията на потребителите и как това влияе върху мрежовата структура?"
+        "InfoInstructionsA": "Първоначално потребителите имат различни произволни мнения и са свързани в произволна мрежа. Опитайте различни стойности на параметрите (или изберете един от сценариите), стартирайте симулацията и наблюдавайте какво се случва. Как се променят мненията на потребителите и как това влияе върху мрежовата структура?",
+        "TopicCount": "Брой теми",
+        "Topic": "Тема",
+        "TopicEconomy": "Икономика",
+        "TopicEnvironment": "Околна среда",
+        "TopicForeign": "Външна политика",
+        "TopicEducation": "Образование",
+        "TopicHealth": "Здраве",
+        "CrossOpinionLinks": "Връзки между различни мнения",
     }
 }

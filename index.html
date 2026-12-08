@@ -108,6 +108,18 @@
                       <option value="0.9" selected="selected">$Often</option>
                     </select>
                   </div>
+                  <div class="para-line"><span class="lang-command">TopicCount</span>:&nbsp;&nbsp;
+                    <select id="topic-count" aria-label="Number of Topics">
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3" selected="selected">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                    </select>
+                  </div>
+                    <div class="para-line"><span class="lang-command">Topic</span>:&nbsp;&nbsp;
+                    <select id="topic" aria-label="Topic Selection"></select>
+                  </div>
                 </div>
               </div>
 
@@ -121,6 +133,11 @@
                     </div>
                     <div class="para-line">
                       <span class="lang-command">MorePopular</span><span class="symbol large"></span>
+                    </div>
+                    <div id="cross-opinion-metric" class="para-line">
+                      <span class="lang-command">CrossOpinionLinks</span>:
+                      <strong id="cross-opinion-ratio">0.0%</strong>
+                      <span> | t (&lt;20%): </span><strong id="cross-opinion-time"></strong>
                     </div>
                 </div>
             </div>
@@ -164,6 +181,7 @@
                       <li><span class="lang-command">Tolerance</span>: <code class="lang-command">Medium</code></li>
                       <li><span class="lang-command">Influence</span>: <code class="lang-command">Off</code></li>
                       <li><span class="lang-command">Unfriending</span>: <code class="lang-command">Never</code></li>
+                      <li><span class="lang-command">TopicCount</span>: <code>1</code></li>
                     </ul>
                     <hr>
                 </div>
@@ -194,6 +212,7 @@
                       <li><span class="lang-command">Tolerance</span>: <code class="lang-command">Medium</code></li>
                       <li><span class="lang-command">Influence</span>: <code class="lang-command">Strong</code></li>
                       <li><span class="lang-command">Unfriending</span>: <code class="lang-command">Never</code></li>
+                      <li><span class="lang-command">TopicCount</span>: <code>1</code></li>
                     </ul>
                     <hr>
                 </div>
@@ -224,6 +243,7 @@
                       <li><span class="lang-command">Tolerance</span>: <code class="lang-command">Medium</code></li>
                       <li><span class="lang-command">Influence</span>: <code class="lang-command">Off</code></li>
                       <li><span class="lang-command">Unfriending</span>: <code class="lang-command">Often</code></li>
+                      <li><span class="lang-command">TopicCount</span>: <code>1</code></li>
                     </ul>
                     <hr>
                 </div>
@@ -254,6 +274,7 @@
                       <li><span class="lang-command">Tolerance</span>: <code class="lang-command">Medium</code></li>
                       <li><span class="lang-command">Influence</span>: <code class="lang-command">Strong</code></li>
                       <li><span class="lang-command">Unfriending</span>: <code class="lang-command">Often</code></li>
+                      <li><span class="lang-command">TopicCount</span>: <code>1</code></li>
                     </ul>
                     <hr>
                 </div>
@@ -284,6 +305,7 @@
                       <li><span class="lang-command">Tolerance</span>: <code class="lang-command">High</code></li>
                       <li><span class="lang-command">Influence</span>: <code class="lang-command">Strong</code></li>
                       <li><span class="lang-command">Unfriending</span>: <code class="lang-command">Often</code></li>
+                      <li><span class="lang-command">TopicCount</span>: <code>1</code></li>
                     </ul>
                     <hr>
                 </div>
@@ -309,7 +331,10 @@
         <div class="row">
           <div class="col-md-2 col-sm-12">
             <div id="copyright">
-              <p><img src="img/block-iu.png" height="16" width="13" alt="IUB" align="top">&nbsp; <a class="copy" href="https://www.iu.edu/copyright/index.html">Copyright &copy; 2019</a><br/></p>
+              <p><a class="copy" href="LICENSE">Copyright &copy; 2017 Hao Peng</a><br/>
+                Modifications &copy; 2026 noemaru1011<br/>
+                <a class="copy" href="LICENSE">MIT License</a>
+              </p>
               <p><a class="copy" href="http://www.nagoya-u.ac.jp/"><img src="img/NU_logo.png" height="22" width="38" alt="Nagoya Univ" border="0"></a></p>
               <p><a class="copy" href="http://www.jst.go.jp/kisoken/presto/en/index.html"><img src="img/presto_enS.jpg" height="26" width="74" alt="Presto" border="0"></a></p>
             </div>
